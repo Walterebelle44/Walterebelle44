@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%20There,%20I'm%20Walter%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20DevOps%20%7C%20Cybersecurity%20&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%20There,%20I'm%20Walter%20&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20DevOps%20%7C%20Cybersecurity%20&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2C5364&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Full-Stack+Developer;DevOps+%26+Cloud+Infrastructure+Engineer;Junior+Cybersecurity+Engineer;Passionate+about+Cybersecurity+%F0%9F%94%90" alt="Typing SVG" />
@@ -14,57 +14,39 @@
 
 <br/>
 
-## 👨🏽‍💻 About Me
 
-```yaml
-name: Ebelle Walter
-role: Software & DevOps Engineer
-location: Douala, Cameroon 🇨🇲
-education: Licence Genie Logiciel @ IUT de Douala
-focus: Full-Stack Development · DevOps · Real-Time Systems · Cybersecurity
-languages_spoken: [French, English]
-currently_exploring: Offensive Security · Cloud-Native DevOps · Kubernetes
-fun_fact: I build proxies, sniffers, and exploit frameworks for fun 🕵️‍♂️
-```
-
-- 🔭 Currently building **full-stack IoT & web platforms** (Laravel + Nuxt, MQTT, WebSockets)
-- 🛡️ Practicing **offensive security**: network sniffing, MITM attacks, web app pentesting, malware analysis
-- ⚙️ Diving deeper into **DevOps & Cloud**: Docker, Kubernetes, CI/CD pipelines, AWS
-- 🌱 Always learning — new stacks, new protocols, new ways to break (and fix) things
-- 💬 Ask me about **Laravel, Nuxt, IoT architectures, or network security**
-- ⚡ Fun fact: I once built a network sniffer and a Wi-Fi handshake capture tool from scratch
 
 <br/>
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 <br/>
 
-### 💻 Languages
+###  Languages
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=java,php,html,css,js,ts,python,c,cpp,tailwind&theme=dark" />
 </p>
 
-### 🧩 Frameworks & Libraries
+###  Frameworks & Libraries
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=laravel,spring,nuxtjs,nextjs,express,vuejs,django&theme=dark" />
 </p>
 
-### 🐳 DevOps · Cloud · Infrastructure
+###  DevOps · Cloud · Infrastructure
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=linux,docker,jenkins,nginx,git,github,gitlab,kubernetes,aws,bash,vscode&theme=dark" />
 </p>
 
-### 🗄️ Databases
+###  Databases
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
 </p>
 
-### 🛠️ Tools & Others
+###  Tools & Others
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=vagrant,wireshark,postman,figma&theme=dark" />
@@ -76,7 +58,7 @@ fun_fact: I build proxies, sniffers, and exploit frameworks for fun 🕵️‍�
 
 <br/>
 
-## 🔐 Cybersecurity Toolkit
+##  Cybersecurity Toolkit
 
 <p align="left">
 <img src="https://img.shields.io/badge/Network%20Sniffing-black?style=for-the-badge&logo=wireshark&logoColor=blue" />
@@ -95,46 +77,19 @@ fun_fact: I build proxies, sniffers, and exploit frameworks for fun 🕵️‍�
 
 <br/>
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Walterebelle44&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Walterebelle44&layout=compact&theme=tokyonight&hide_border=true" width="42%"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Walterebelle44&theme=tokyonight&hide_border=true" width="60%"/>
+
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Walterebelle44&theme=tokyo-night&hide_border=true" width="90%"/>
+
 
 </div>
 
-<br/>
 
-## 🧪 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Walterebelle44/BioTrack">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Walterebelle44&repo=BioTrack&theme=tokyonight&hide_border=true" width="45%"/>
-</a>
-<a href="https://github.com/Walterebelle44/GameStore">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Walterebelle44&repo=GameStore&theme=tokyonight&hide_border=true" width="45%"/>
-</a>
-
-</div>
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/william-ebelle-258268428/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="walterebelle4@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Walterebelle44"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-</p>
 
 <br/>
 
